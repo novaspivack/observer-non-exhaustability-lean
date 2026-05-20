@@ -26,8 +26,8 @@ require «reflective-fold-obstruction-lean» from git
   @ "main"
 
 /--
-**nems-lean** — pinned **before** `reflexive-closure-lean` so `.lake/packages/nems-lean` exists
-as a sibling of `.lake/packages/reflexive-closure-lean` (that repo uses `require … from "../nems-lean"`).
+**nems-lean** — pinned **before** `reflexive-closure-lean` so Lake resolves nems first
+in the dependency graph (both git-pinned; no sibling paths).
 -/
 require «nems-lean» from git
   "https://github.com/novaspivack/nems-lean.git"
