@@ -9,8 +9,7 @@ This repository is part of the **Reflexive Reality** research program by [Nova S
 
 | Link | Description |
 |------|-------------|
-| [Research page](https://www.novaspivack.com/research/) | Full index of all papers, programs, and Lean archives |
-| [Full abstracts](https://novaspivack.github.io/research/abstracts/#b5e-observer-non-exhaustibility) | Complete abstract for this library's papers |
+| [Research abstracts (notice)](https://novaspivack.github.io/research/abstracts/) | Temporary notice while the public abstracts index is revised during an ongoing audit; per-record Zenodo DOIs remain the authoritative citations |
 | [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) | Citable DOI hub for the NEMS program |
 
 All results are machine-checked in Lean 4 with a zero-sorry policy on proof targets.
@@ -65,7 +64,7 @@ lake build Observer.Nonexhaustability
 
 ## Documentation
 
-See [MANIFEST.md](MANIFEST.md) for the full module inventory, theorem list, and proof-status accounting. The companion paper is published on Zenodo — see [novaspivack.com/research](https://www.novaspivack.com/research).
+See [MANIFEST.md](MANIFEST.md) for the full module inventory, theorem list, and proof-status accounting. The companion paper is published on Zenodo — see [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270).
 <!-- NOVA_ZPO_ZENODO_SOFTWARE_BEGIN -->
 **Archival software (Zenodo):** https://doi.org/10.5281/zenodo.19429254
 <!-- NOVA_ZPO_ZENODO_SOFTWARE_END -->
